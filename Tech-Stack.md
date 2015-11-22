@@ -14,8 +14,8 @@ Our stack components are:
 
 This is our development stack. You can ask, dev stack, what about Node.js. As I said before, we'll use Node.js as a static content server. So we are able to deploy our AngularJS app in any http server, in the Node.js as well.
 
-**AngularJS** - angular-mocks, angular-resource, angular-bootstrap
+**AngularJS** - here is our beloved framework. Besides the angular core features we'll need angular-mocks to support our tests and angular-resource to provide an easy way to consume RESTful webservices.
 
-**Bootstrap** - jquery
+**Bootstrap** - currently I'm not good enough on CSS3, so I use Bootstrap to improve my UI design. I'm sure this is not cool and I feel like I need to revert this situation as soon as possible. Everybody knows jQuery, it is here because of the bootstrap dependency on it. jQuery can be useful to AngularJS too.
 
-**Angular UI Router**
+**Angular UI Router** - 
