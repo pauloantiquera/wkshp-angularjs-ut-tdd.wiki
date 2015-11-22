@@ -17,6 +17,9 @@ This is our development stack. You can ask, dev stack, what about Node.js. As I 
 Now we can discuss our prod stack:
 
 **AngularJS** - angular-mocks, angular-resource, angular-bootstrap
+
 **jQuery**
+
 **Bootstrap**
+
 **Angular UI Router**
