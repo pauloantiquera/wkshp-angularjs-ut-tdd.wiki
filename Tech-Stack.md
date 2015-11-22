@@ -11,3 +11,12 @@ Our stack components are:
 **PhantomJS** - speaking on productivity PhantomJS will provide headless testing feature, so we can get a pure text-based testing environment.
 
 **Jasmine** - it's a BDD framework. We can use to cover all Test Pyramid levels. In this workshop, it'll cover unit-testing.
+
+This is our development stack. You can ask, dev stack, what about Node.js. As I said before, we'll use Node.js as a static content server. So we are able to deploy our AngularJS app in any http server, in the Node.js as well.
+
+Now we can discuss our prod stack:
+
+**AngularJS** - angular-mocks, angular-resource, angular-bootstrap
+**jQuery**
+**Bootstrap**
+**Angular UI Router**
