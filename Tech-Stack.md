@@ -19,3 +19,5 @@ This is our development stack. You can ask, dev stack, what about Node.js. As I 
 **Bootstrap** - currently I'm not good enough on CSS3, so I use Bootstrap to improve my UI design. I'm sure this is not cool and I feel like I need to revert this situation as soon as possible. Everybody knows jQuery, it is here because of the bootstrap dependency on it. jQuery can be useful to AngularJS too.
 
 **Angular UI Router** - this is a router framework for AngularJS. A router is used to manage the navigation through SPA (single page application) views.
+
+The files package.json and bower.json describe the configuration.
