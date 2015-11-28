@@ -21,3 +21,5 @@ This is our development stack. You can ask, dev stack, what about Node.js. As I 
 **Angular UI Router** - this is a router framework for AngularJS. A router is used to manage the navigation through SPA (single page application) views.
 
 The files package.json and bower.json describe the configuration.
+
+As well known, the wheel was invented already, let's use it. We'll take  the John Papa [Angular Style Guide](https://github.com/pauloantiquera/angular-styleguide) as our reference for this workshop. Let's do a Shuhari experience.
