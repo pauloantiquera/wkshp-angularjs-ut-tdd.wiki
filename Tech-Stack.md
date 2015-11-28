@@ -1,5 +1,3 @@
-# Tech Stack
-
 Our stack components are:
 
 **Node.js** - for serving static content, I know that Node is more than that, but we'll use it as a simple http-server. Sorry about that. But wait, npm will be useful too.
