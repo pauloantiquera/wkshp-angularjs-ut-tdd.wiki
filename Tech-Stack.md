@@ -6,7 +6,7 @@ Our stack components are:
 
 **Bower** - this guy will help us to manage our dependencies, dev and prod.
 
-**Karma** - we suppose to have a workshop with TDD, so it'll be necessary create a  productive test environment. Karma is a test runner which provides that env.
+**Karma** - we suppose to have a workshop with TDD, so it'll be necessary create a productive test environment. Karma is a test runner which provides that env.
 
 **PhantomJS** - speaking on productivity PhantomJS will provide headless testing feature, so we can get a pure text-based testing environment.
 
