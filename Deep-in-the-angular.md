@@ -12,7 +12,7 @@ It's a SPA framework which provides:
 
 **Services/Factories -** they help us to stay "DRY". That's it DO NOT REPEAT YOURSELF. Services and factories are manners to share code. Please, don't ask me   how to inject a controller into another.
 
-**Directives - ** are ways to reuse layout stuff, also permit to put some behavior to pieces of layout.
+**Directives -** are ways to reuse layout stuff, also permit to put some behavior to pieces of layout.
 
 **Http Interceptors -** allow inject some actions before and after http requests/responses.
 
