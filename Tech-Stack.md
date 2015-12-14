@@ -10,7 +10,7 @@ Our stack components are:
 
 **Jasmine** - it's a BDD framework. We can use to cover all Test Pyramid levels. In this workshop, it'll cover unit-testing.
 
-This is our development stack. You can ask, dev stack, what about Node.js. As I said before, we'll use Node.js as a static content server. So we are able to deploy our AngularJS app in any http server, in the Node.js as well.
+This is our development stack. You can ask, dev stack, what about Node.js. As I said before, we'll use Node.js as a static content server. So we are able to deploy our AngularJS app on any http server, on Node.js as well.
 
 **AngularJS** - here is our beloved framework. Besides the angular core features we'll need angular-mocks to support our tests and angular-resource to provide an easy way to consume RESTful webservices.
 
